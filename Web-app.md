@@ -4,8 +4,7 @@ A net7.0 Blazor WebAssembly web application that converts JSON to Powershell cla
 
 Hosted with github pages at [json2ps.app](https://json2ps.app/)
 
-## Description
-Leverages: 
+## Built with 
 
 * [CodeMirror6](https://codemirror.net/)
 * [tailwindcss](https://tailwindcss.com/)
